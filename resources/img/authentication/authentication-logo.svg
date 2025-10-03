@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="46.09 85 1019.62 242.25">
+  <!-- Logo group (left side) -->
+  <g fill="#0B3B76" transform="translate(0,0) scale(0.85)">
+    <!-- Laurel wreath left -->
+    <path d="M130 220c-25-40-25-85 0-120-30 15-55 45-55 85s25 70 55 85z"/>
+    <path d="M110 340c-30-35-35-75-15-115-25 20-45 55-40 90 5 35 25 60 55 70z"/>
+    <!-- Laurel wreath right -->
+    <path d="M382 220c25-40 25-85 0-120 30 15 55 45 55 85s-25 70-55 85z"/>
+    <path d="M402 340c30-35 35-75 15-115 25 20 45 55 40 90-5 35-25 60-55 70z"/>
+    <!-- Book -->
+    <path d="M150 280c0-40 90-40 110-20 20-20 110-20 110 20v60c-40-20-90-20-110-10-20-10-70-10-110 10z"/>
+    <!-- Mortarboard -->
+    <polygon points="256,110 150,160 256,210 362,160"/>
+    <rect x="220" y="210" width="72" height="20"/>
+    <!-- Tassel -->
+    <line x1="362" y1="160" x2="362" y2="200" stroke="#0B3B76" stroke-width="8"/>
+    <circle cx="362" cy="205" r="10"/>
+  </g>
+
+  <!-- Text “EDUCATION” (right side, centered) -->
+  <text x="420" y="260" font-family="Arial, Helvetica, sans-serif" font-size="110" font-weight="bold" fill="#0B3B76" dominant-baseline="middle">
+    EDUCATION
+  </text>
+</svg>
